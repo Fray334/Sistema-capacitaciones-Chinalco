@@ -1,0 +1,24 @@
+# Entornos
+.env
+.env.local
+*.env
+
+# Python (backend, etl)
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Datos crudos del ETL (no se versionan)
+etl/data/*
+!etl/data/.gitkeep
+!etl/data/reporte_perfilado.txt
+
+# Node / Next.js (el frontend trae su propio .gitignore además de este)
+node_modules/
+
+# Sistema operativo / editores
+.DS_Store
+.vscode/
+.idea/
